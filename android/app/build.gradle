@@ -1,0 +1,20 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'app.tilawa'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'app.tilawa'
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+        manifestPlaceholders = [defaultUrl: (project.findProperty('siteUrl') ?: 'https://example.com/')]
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+dependencies {
+    implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.5.0'
+}
